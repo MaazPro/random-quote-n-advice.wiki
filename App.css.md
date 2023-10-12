@@ -22,25 +22,25 @@
 * Line 26: Rounds the corners of the "card" elements with a border radius of 25 pixels, giving them a rounded appearance.
 * Line 27: Adds padding inside the "card" elements, equivalent to 2% of their width/height, which creates spacing between content and the card's edges.
 * Line 28: Applies a box shadow with a horizontal offset of 10 pixels and a vertical offset of 10 pixels. The color and spread of the shadow are not specified, so it uses the defaults.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 31: This CSS rule targets elements with the class "heading."
+* Line 32: Makes the "heading" elements use a flex layout, which is useful for aligning and distributing elements within them.
+* Line 33: Aligns the child elements of the "heading" vertically in the center, ensuring they are vertically centered within the container.
+* Line 34: Sets the height of the "heading" elements to a fixed value of 582 pixels. This defines the vertical size of the container.
+* Line 37: This CSS rule targets elements with the class "button."
+* Line 38: Specifies that the element's position is relative to its normal position in the document flow.
+* Line 39: Removes the default focus outline when the button is clicked or selected.
+* Line 40: Removes any underlines or text decorations on the button text.
+* Line 41: Rounds the corners of the button with a border radius of 50 pixels, giving it a circular appearance.
+* Line 42: Makes the button use a flex layout, which is useful for aligning and distributing elements within it.
+* Line 43: Horizontally centers the content (text or other elements) within the button.
+* Line 44: Vertically centers the content within the button.
+* Line 45: Changes the mouse cursor to a pointer (usually a hand icon) when hovering over the button, indicating it's clickable.
+* Line 46: Converts the button text to uppercase, making all the letters capitalized.
+* Line 47: Sets the height of the button to a fixed value of 200 pixels.
+* Line 48: Sets the width of the button to a fixed value of 210 pixels.
+* Line 49: Sets the opacity of the button to 1, meaning it's fully opaque (not transparent).
+* Line 50: Sets the background color of the button to white (#ffffff).
+* Line 51: Adds a 1-pixel solid border around the button with a semi-transparent blue color (rgba(22, 76, 167, 0.6)).
 * Line :
 * Line :
 * Line :
