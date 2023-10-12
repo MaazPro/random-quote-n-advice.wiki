@@ -41,23 +41,23 @@
 * Line 49: Sets the opacity of the button to 1, meaning it's fully opaque (not transparent).
 * Line 50: Sets the background color of the button to white (#ffffff).
 * Line 51: Adds a 1-pixel solid border around the button with a semi-transparent blue color (rgba(22, 76, 167, 0.6)).
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 54: This CSS rule targets `span` elements that are descendants of elements with the class "button." 
+* Line 55: Sets the text color of the `span` elements to a shade of blue (#164ca7).
+* Line 56: Defines the font size for the text within the `span` elements as 12 pixels.
+* Line 57: Specifies the font weight for the text within the span elements as 500, which is a medium thickness.
+* Line 58: Adds 0.7 pixels of space between characters in the text within the `span` elements, increasing the letter spacing.
+* Line 61: This CSS rule targets elements with the class "button" when they are in the "hover" state, meaning when a user hovers their mouse pointer over the element.
+* Line 62: Applies an animation named "rotate" with a duration of 0.7 seconds and an easing function (animation timing) of "ease-in-out." The "both" keyword means that both the animation's start and end states are applied. This CSS is triggering an animation called "rotate" when the button is hovered
+* Line 65: This CSS rule targets span elements that are descendants of elements with the class "button" when the parent "button" element is in the "hover" state, i.e., when a user hovers their mouse pointer over the button.
+* Line 66: Applies an animation named "storm" with a duration of 0.7 seconds and an easing function of "ease-in-out." The "both" keyword means that both the animation's start and end states are applied.
+* Line 67: Specifies a delay of 0.06 seconds before starting the "storm" animation on the `span` element. This means that the animation will start a short time (0.06 seconds) after the hover event begins. The "storm" animation details (keyframes) would be defined elsewhere in the CSS.
+* Line 70: This CSS rule defines a keyframes animation named "rotate."
+* Line 71 - 73: At the beginning of the animation (0% progress), the CSS properties within this block are defined. It sets the transform property to rotate the element by 0 degrees and translate it in 3D space to (0, 0, 0).
+* Line 74 - 76: 25%: At 25% progress, the transform property is defined to rotate the element by 3 degrees while keeping the translation at (0, 0, 0).
+* Line 77 - 79: At 50% progress, it rotates the element by -3 degrees while maintaining the same translation values.
+* Line 80 - 82: At 75% progress, it rotates the element by 1 degree with the same translation values.
+* Line 83 - 85: At the end of the animation (100% progress), it returns the element to its original state by setting the rotation to 0 degrees and keeping the translation at (0, 0, 0).
+* Line 86: This marks the end of the `keyframes route` animation.
 * Line :
 * Line :
 * Line :
