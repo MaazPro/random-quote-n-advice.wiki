@@ -58,6 +58,13 @@
 * Line 80 - 82: At 75% progress, it rotates the element by 1 degree with the same translation values.
 * Line 83 - 85: At the end of the animation (100% progress), it returns the element to its original state by setting the rotation to 0 degrees and keeping the translation at (0, 0, 0).
 * Line 86: This marks the end of the `keyframes route` animation.
+* Line 88: This CSS rule defines a keyframes animation named "storm."
+* Line 89 - 91: At the beginning of the animation (0% progress), the CSS properties within this block are defined. It sets the `transform` property to translate the element in 3D space, moving it in the x-axis by 0 pixels and applying a `translateZ(0)` transformation for 3D rendering.
+* Line 92 - 94: At 25% progress, it translates the element in the x-axis by 4 pixels while still applying `translateZ(0)` for 3D rendering.
+* Line 95 - 97:  At 50% progress, it translates the element in the x-axis by -3 pixels with `translateZ(0)` for 3D rendering.
+* Line 98 - 100:  At 75% progress, it translates the element in the x-axis by 2 pixels and retains the `translateZ(0)` transformation for 3D rendering.
+* Line 101 - 103:  At the end of the animation (100% progress), it returns the element to its original position by setting the x-axis translation to 0 pixels and still applying `translateZ(0)` for 3D rendering.
+* Line 104: This closes `keyframe` animation named "storm".
 * Line :
 * Line :
 * Line :
@@ -71,35 +78,7 @@
 * Line :
 * Line :
 * Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* 
 ```css
 1 #root, html, body {
 2  margin: 0;
