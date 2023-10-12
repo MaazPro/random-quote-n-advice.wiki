@@ -14,19 +14,18 @@
    * `this.setState({ advice });` This line updates the component's state using the `setState` method. It sets the "advice" property in the component's state with the fetched advice, causing a re-render of the component with the new advice data.
    * `.catch((error) => {` This line follows the .then block and is used to handle errors if the HTTP request fails.
    * `console.log(error);` Inside the `.catch` block, this line logs any errors to the console for debugging or error handling.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 26: This line marks the beginning of the `render` method, a required method in React class components responsible for rendering the component's user interface.
+* Line 28: This line represents a `<div>` element with the class name "app," which serves as the root container for the component. 
+* Line 29:  Within the "app" container, this line defines another `<div>` element with the class name "card," creating a container for the advice content.
+* Line 30: Inside the "card" container, this line renders an `<h1>` element with the class name "heading." The text content of this element is set to the value of the "advice" property in the component's state, which will display the fetched advice.
+* Line 31:  Below the advice text, this line creates a `<button>` element with the class name "button." It also specifies an `onClick` event handler, which calls the fetchAdvice method when the button is clicked.
+* Line 32: Inside the button element, this line adds a `<span>` with the text "GIVE ME ADVICE!" as the button label.
+* Line 33: Closes the button element.
+* Line 34: Closes the "card" container.
+* Line 35: Closes the "app" container.
+* Line 36: Closes the `render` method.
+* Line 40: Exports the `App.js`file.
+
 
 ```javascript
 1 import React from 'react';
