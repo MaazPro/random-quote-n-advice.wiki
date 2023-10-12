@@ -2,28 +2,26 @@
 * Line 2: This line sets `margin` to 0.
 * Line 3: This line sets `padding` to 0.
 * Line 4: This property sets the height of the selected elements to 100vh, which is 100% of the viewport height. This ensures that the HTML and body elements take up the full vertical height of the viewport.
-* Line 5:
-* Line 6:
-* Line 7:
-* Line 8:
-* Line 9:
-* Line 10:
-* Line 11:
-* Line 12:
-* Line 1:
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 5: This property sets the box-sizing model to "border-box." This model includes the element's padding and border in its total width and height, ensuring more predictable and consistent sizing for elements.
+* Line 8: This selector targets HTML elements with the class name "app."
+* Line 9: Sets the height of the "app" elements to 100% of their parent's height, ensuring they take up the full vertical space.
+* Line 10: Defines the background for the "app" elements. It consists of a linear gradient overlay and an image (city.jpg). The gradient provides a semi-transparent dark overlay to the background image.
+* Line 11: This property ensures that the background image is scaled to cover the entire element, preserving its aspect ratio.
+* Line 12: Centers the background image both horizontally and vertically within the "app" elements.
+* Line 13: Turns the "app" elements into a flex container, enabling the use of flexbox layout for its child elements.
+* Line 14: Horizontally centers the child elements within the flex container.
+* Line 15: Vertically centers the child elements within the flex container.
+* Line 16: Sets the text alignment within the "app" elements to center, ensuring that text content is centered horizontally.
+* Line 19: This CSS rule targets elements with the class "card."
+* Line 20: Sets the background color of the "card" elements to "whitesmoke."
+* Line 21: Sets the width of the "card" elements to 40% of their parent container's width.
+* Line 22: Sets the height of the "card" elements to 20% of their parent container's height.
+* Line 23: Makes the "card" elements use a flex layout, which is useful for aligning and distributing elements within them.
+* Line 24: Aligns the child elements of the "card" vertically in the center.
+* Line 25: Specifies that the child elements should be stacked vertically, creating a column layout.
+* Line 26: Rounds the corners of the "card" elements with a border radius of 25 pixels, giving them a rounded appearance.
+* Line 27: Adds padding inside the "card" elements, equivalent to 2% of their width/height, which creates spacing between content and the card's edges.
+* Line 28: Applies a box shadow with a horizontal offset of 10 pixels and a vertical offset of 10 pixels. The color and spread of the shadow are not specified, so it uses the defaults.
 * Line :
 * Line :
 * Line :
