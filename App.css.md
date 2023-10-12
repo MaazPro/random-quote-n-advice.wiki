@@ -65,20 +65,11 @@
 * Line 98 - 100:  At 75% progress, it translates the element in the x-axis by 2 pixels and retains the `translateZ(0)` transformation for 3D rendering.
 * Line 101 - 103:  At the end of the animation (100% progress), it returns the element to its original position by setting the x-axis translation to 0 pixels and still applying `translateZ(0)` for 3D rendering.
 * Line 104: This closes `keyframe` animation named "storm".
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* 
+* Line 106: This is a media query that targets screens with a maximum width of 600 pixels. The CSS within this block will apply only when the screen's width is 600 pixels or less.
+* Line 107: This CSS rule targets elements with the class "card" inside the specified media query.
+* Line 108: Within the media query, it sets the width of the "card" elements to 80% of their parent container's width when the screen width is 600 pixels or less.
+* Line 109: Within the media query, it sets the height of the "card" elements to 30% of their parent container's height when the screen width is 600 pixels or less.
+
 ```css
 1 #root, html, body {
 2  margin: 0;
